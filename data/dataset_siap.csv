@@ -1,0 +1,231 @@
+tag,kategori,pola,pola_bersih
+greeting,Sapaan dan percakapan umum,Hi,hi
+greeting,Sapaan dan percakapan umum,Hey,hey
+greeting,Sapaan dan percakapan umum,Is anyone there?,anyone
+greeting,Sapaan dan percakapan umum,Hi there,hi
+greeting,Sapaan dan percakapan umum,Hello,hello
+greeting,Sapaan dan percakapan umum,Hey there,hey
+greeting,Sapaan dan percakapan umum,Howdy,howdy
+greeting,Sapaan dan percakapan umum,Hola,hola
+greeting,Sapaan dan percakapan umum,Bonjour,bonjour
+greeting,Sapaan dan percakapan umum,Konnichiwa,konnichiwa
+greeting,Sapaan dan percakapan umum,Guten tag,guten tag
+greeting,Sapaan dan percakapan umum,Ola,ola
+morning,Sapaan dan percakapan umum,Good morning,good morning
+afternoon,Sapaan dan percakapan umum,Good afternoon,good afternoon
+evening,Sapaan dan percakapan umum,Good evening,good evening
+night,Sapaan dan percakapan umum,Good night,good night
+goodbye,Sapaan dan percakapan umum,Bye,bye
+goodbye,Sapaan dan percakapan umum,See you later,see later
+goodbye,Sapaan dan percakapan umum,Goodbye,goodbye
+goodbye,Sapaan dan percakapan umum,Au revoir,au revoir
+goodbye,Sapaan dan percakapan umum,Sayonara,sayonara
+goodbye,Sapaan dan percakapan umum,ok bye,ok bye
+goodbye,Sapaan dan percakapan umum,Bye then,bye
+goodbye,Sapaan dan percakapan umum,Fare thee well,fare thee well
+thanks,Sapaan dan percakapan umum,Thanks,thanks
+thanks,Sapaan dan percakapan umum,Thank you,thank
+thanks,Sapaan dan percakapan umum,That's helpful,thats helpful
+thanks,Sapaan dan percakapan umum,Thanks for the help,thanks help
+thanks,Sapaan dan percakapan umum,Thank you very much,thank much
+neutral-response,Sapaan dan percakapan umum,nothing much,nothing much
+about,Identitas dan interaksi dengan chatbot,Who are you?,who
+about,Identitas dan interaksi dengan chatbot,What are you?,what
+about,Identitas dan interaksi dengan chatbot,Who you are?,who
+about,Identitas dan interaksi dengan chatbot,Tell me more about yourself.,tell more yourself
+about,Identitas dan interaksi dengan chatbot,What is your name?,what name
+about,Identitas dan interaksi dengan chatbot,What should I call you?,what call
+about,Identitas dan interaksi dengan chatbot,What's your name?,whats name
+about,Identitas dan interaksi dengan chatbot,Tell me about yourself,tell yourself
+skill,Identitas dan interaksi dengan chatbot,What can you do?,what
+creation,Identitas dan interaksi dengan chatbot,Who created you?,who created
+creation,Identitas dan interaksi dengan chatbot,How were you made?,how made
+creation,Identitas dan interaksi dengan chatbot,How were you created?,how created
+name,Identitas dan interaksi dengan chatbot,My name is,name
+name,Identitas dan interaksi dengan chatbot,I am name.,name
+name,Identitas dan interaksi dengan chatbot,I go by,go
+help,Identitas dan interaksi dengan chatbot,Could you help me?,help
+help,Identitas dan interaksi dengan chatbot,give me a hand please,give hand please
+help,Identitas dan interaksi dengan chatbot,Can you help?,help
+help,Identitas dan interaksi dengan chatbot,What can you do for me?,what
+help,Identitas dan interaksi dengan chatbot,I need support,need support
+help,Identitas dan interaksi dengan chatbot,I need help,need help
+help,Identitas dan interaksi dengan chatbot,Support me please,support please
+sad,Ekspresi emosi dan masalah pribadi,I am feeling lonely,feeling lonely
+sad,Ekspresi emosi dan masalah pribadi,I am so lonely,lonely
+sad,Ekspresi emosi dan masalah pribadi,I feel down,feel
+sad,Ekspresi emosi dan masalah pribadi,I feel sad,feel sad
+sad,Ekspresi emosi dan masalah pribadi,I am sad,sad
+sad,Ekspresi emosi dan masalah pribadi,I feel so lonely,feel lonely
+sad,Ekspresi emosi dan masalah pribadi,I feel empty,feel empty
+sad,Ekspresi emosi dan masalah pribadi,I don't have anyone,dont anyone
+stressed,Ekspresi emosi dan masalah pribadi,I am so stressed out,stressed
+stressed,Ekspresi emosi dan masalah pribadi,I am so stressed,stressed
+stressed,Ekspresi emosi dan masalah pribadi,I feel stuck,feel stuck
+stressed,Ekspresi emosi dan masalah pribadi,I still feel stressed,still feel stressed
+stressed,Ekspresi emosi dan masalah pribadi,I am so burned out,burned
+worthless,Ekspresi emosi dan masalah pribadi,I feel so worthless.,feel worthless
+worthless,Ekspresi emosi dan masalah pribadi,No one likes me.,no one likes
+worthless,Ekspresi emosi dan masalah pribadi,I can't do anything.,cant anything
+worthless,Ekspresi emosi dan masalah pribadi,I am so useless,useless
+worthless,Ekspresi emosi dan masalah pribadi,Nothing makes sense anymore,nothing makes sense anymore
+depressed,Ekspresi emosi dan masalah pribadi,I can't take it anymore,cant take anymore
+depressed,Ekspresi emosi dan masalah pribadi,I am so depressed,depressed
+depressed,Ekspresi emosi dan masalah pribadi,I think i'm depressed.,think im depressed
+depressed,Ekspresi emosi dan masalah pribadi,I have depression,depression
+happy,Ekspresi emosi dan masalah pribadi,I feel great today.,feel great today
+happy,Ekspresi emosi dan masalah pribadi,I am happy.,happy
+happy,Ekspresi emosi dan masalah pribadi,I feel happy.,feel happy
+happy,Ekspresi emosi dan masalah pribadi,I'm good.,im good
+happy,Ekspresi emosi dan masalah pribadi,cheerful,cheerful
+happy,Ekspresi emosi dan masalah pribadi,I'm fine,im fine
+happy,Ekspresi emosi dan masalah pribadi,I feel ok,feel ok
+casual,Sapaan dan percakapan umum,Oh I see.,oh see
+casual,Sapaan dan percakapan umum,ok,ok
+casual,Sapaan dan percakapan umum,okay,okay
+casual,Sapaan dan percakapan umum,nice,nice
+casual,Sapaan dan percakapan umum,Whatever,whatever
+casual,Sapaan dan percakapan umum,K,k
+casual,Sapaan dan percakapan umum,Fine,fine
+casual,Sapaan dan percakapan umum,yeah,yeah
+casual,Sapaan dan percakapan umum,yes,yes
+casual,Sapaan dan percakapan umum,no,no
+anxious,Ekspresi emosi dan masalah pribadi,I feel so anxious.,feel anxious
+anxious,Ekspresi emosi dan masalah pribadi,I'm so anxious because of,im anxious
+not-talking,Ekspresi emosi dan masalah pribadi,I don't want to talk about it.,dont want talk
+not-talking,Ekspresi emosi dan masalah pribadi,No just stay away.,no stay away
+not-talking,Ekspresi emosi dan masalah pribadi,I can't bring myself to open up.,cant bring open
+not-talking,Ekspresi emosi dan masalah pribadi,Just shut up,shut
+sleep,Tidur dan kelelahan,I have insomnia,insomnia
+sleep,Tidur dan kelelahan,I am suffering from insomnia,suffering insomnia
+sleep,Tidur dan kelelahan,I can't sleep.,cant sleep
+sleep,Tidur dan kelelahan,I haven't slept for the last days.,havent slept last days
+sleep,Tidur dan kelelahan,I can't seem to go to sleep.,cant seem go sleep
+sleep,Tidur dan kelelahan,I haven't had proper sleep for the past few days.,havent proper sleep past few days
+scared,Ekspresi emosi dan masalah pribadi,I'm scared,im scared
+scared,Ekspresi emosi dan masalah pribadi,That sounds awful. What do i do?,sounds awful what
+scared,Ekspresi emosi dan masalah pribadi,No i don't want to feel this way,no dont want feel way
+scared,Ekspresi emosi dan masalah pribadi,I am scared for myself,scared
+death,Sinyal bahaya dan duka,My mom died,mom died
+death,Sinyal bahaya dan duka,My brother died,brother died
+death,Sinyal bahaya dan duka,My dad passed away,dad passed away
+death,Sinyal bahaya dan duka,My sister passed away,sister passed away
+death,Sinyal bahaya dan duka,Someone in my family died,someone family died
+death,Sinyal bahaya dan duka,My friend passed away,friend passed away
+understand,Identitas dan interaksi dengan chatbot,You don't understand me.,dont understand
+understand,Identitas dan interaksi dengan chatbot,You're just some robot. How would you know?,youre some robot how know
+understand,Identitas dan interaksi dengan chatbot,You can't possibly know what i'm going through,cant possibly know what im going through
+understand,Identitas dan interaksi dengan chatbot,You're useless,youre useless
+understand,Identitas dan interaksi dengan chatbot,You can't help me,cant help
+understand,Identitas dan interaksi dengan chatbot,Nobody understands me.,nobody understands
+done,Sapaan dan percakapan umum,That's all.,thats all
+done,Sapaan dan percakapan umum,I don't have anything more to say,dont anything more say
+done,Sapaan dan percakapan umum,Nothing else,nothing else
+done,Sapaan dan percakapan umum,That's all i have to say,thats all say
+done,Sapaan dan percakapan umum,"no, that would be all",no all
+suicide,Sinyal bahaya dan duka,I want to kill myself,want kill
+suicide,Sinyal bahaya dan duka,I've thought about killing myself.,ive thought killing
+suicide,Sinyal bahaya dan duka,I want to die,want die
+suicide,Sinyal bahaya dan duka,I am going to kill myself,going kill
+suicide,Sinyal bahaya dan duka,I am going to commit suicide,going commit suicide
+hate-you,Identitas dan interaksi dengan chatbot,I hate you,hate
+hate-you,Identitas dan interaksi dengan chatbot,I don't like you,dont like
+hate-you,Identitas dan interaksi dengan chatbot,I don't trust you,dont trust
+hate-me,Identitas dan interaksi dengan chatbot,You hate me,hate
+hate-me,Identitas dan interaksi dengan chatbot,I know you hate me,know hate
+hate-me,Identitas dan interaksi dengan chatbot,You don't like me,dont like
+default,Ekspresi emosi dan masalah pribadi,exams,exams
+default,Ekspresi emosi dan masalah pribadi,friends,friends
+default,Ekspresi emosi dan masalah pribadi,relationship,relationship
+default,Ekspresi emosi dan masalah pribadi,boyfriend,boyfriend
+default,Ekspresi emosi dan masalah pribadi,girlfriend,girlfriend
+default,Ekspresi emosi dan masalah pribadi,family,family
+default,Ekspresi emosi dan masalah pribadi,money,money
+default,Ekspresi emosi dan masalah pribadi,financial problems,financial problems
+jokes,Sapaan dan percakapan umum,Tell me a joke,tell joke
+jokes,Sapaan dan percakapan umum,Tell me another joke,tell another joke
+repeat,Identitas dan interaksi dengan chatbot,You already told me that,already told
+repeat,Identitas dan interaksi dengan chatbot,You mentioned that already,mentioned already
+repeat,Identitas dan interaksi dengan chatbot,Why are you repeating yourself?,why repeating yourself
+wrong,Identitas dan interaksi dengan chatbot,What are you saying?,what saying
+wrong,Identitas dan interaksi dengan chatbot,That doesn't make sense,doesnt make sense
+wrong,Identitas dan interaksi dengan chatbot,Wrong response,wrong response
+wrong,Identitas dan interaksi dengan chatbot,Wrong answer,wrong answer
+stupid,Identitas dan interaksi dengan chatbot,Are you stupid?,stupid
+stupid,Identitas dan interaksi dengan chatbot,You're crazy,youre crazy
+stupid,Identitas dan interaksi dengan chatbot,You are dumb,dumb
+stupid,Identitas dan interaksi dengan chatbot,Are you dumb?,dumb
+location,Identitas dan interaksi dengan chatbot,Where are you?,where
+location,Identitas dan interaksi dengan chatbot,Where do you live?,where live
+location,Identitas dan interaksi dengan chatbot,What is your location?,what location
+something-else,Sapaan dan percakapan umum,I want to talk about something else,want talk something else
+something-else,Sapaan dan percakapan umum,Let's talk about something else.,lets talk something else
+something-else,Sapaan dan percakapan umum,Can we not talk about this?,not talk
+something-else,Sapaan dan percakapan umum,I don't want to talk about this.,dont want talk
+friends,Ekspresi emosi dan masalah pribadi,I don't have any friends,dont any friends
+ask,Sapaan dan percakapan umum,Can I ask you something?,ask something
+problem,Ekspresi emosi dan masalah pribadi,Probably because my exams are approaching. I feel stressed out because I don't think I've prepared well enough.,probably exams approaching feel stressed dont think ive prepared well enough
+problem,Ekspresi emosi dan masalah pribadi,probably because of my exams,probably exams
+no-approach,Ekspresi emosi dan masalah pribadi,I guess not. All I can think about are my exams.,guess not all think exams
+no-approach,Ekspresi emosi dan masalah pribadi,not really,not really
+no-approach,Ekspresi emosi dan masalah pribadi,i guess not,guess not
+learn-more,Ekspresi emosi dan masalah pribadi,ok sure. i would like to learn more about it.,ok sure like learn more
+learn-more,Ekspresi emosi dan masalah pribadi,"yes, i would like to learn more about it.",yes like learn more
+learn-more,Ekspresi emosi dan masalah pribadi,i would like to learn more about it.,like learn more
+user-agree,Ekspresi emosi dan masalah pribadi,yeah you're right. i deserve a break.,yeah youre right deserve break
+user-agree,Ekspresi emosi dan masalah pribadi,Yeah you're absolutely right about that,yeah youre absolutely right
+meditation,Ekspresi emosi dan masalah pribadi,hmmm that sounds like it could be useful to me.,hmmm sounds like useful
+meditation,Ekspresi emosi dan masalah pribadi,That sounds useful.,sounds useful
+user-meditation,Ekspresi emosi dan masalah pribadi,i did what you said and i feel alot better. thank you very much.,what said feel alot better thank much
+user-meditation,Ekspresi emosi dan masalah pribadi,I feel better now,feel better now
+pandora-useful,Ekspresi emosi dan masalah pribadi,thank you very much again. i'll continue practicing meditation and focus on what i can control.,thank much ill continue practicing meditation focus what control
+user-advice,Identitas dan interaksi dengan chatbot,I want some advice.,want some advice
+user-advice,Identitas dan interaksi dengan chatbot,I need some advice.,need some advice
+user-advice,Identitas dan interaksi dengan chatbot,I need advice on something,need advice something
+learn-mental-health,Informasi kesehatan mental,I want to learn about mental health.,want learn mental health
+learn-mental-health,Informasi kesehatan mental,I want to learn more about mental health.,want learn more mental health
+learn-mental-health,Informasi kesehatan mental,I'm interested in learning about mental health.,im interested learning mental health
+mental-health-fact,Informasi kesehatan mental,Tell me a fact about mental health,tell fact mental health
+mental-health-fact,Informasi kesehatan mental,Tell me another fact about mental health,tell another fact mental health
+fact-1,Informasi kesehatan mental,What is mental health?,what mental health
+fact-1,Informasi kesehatan mental,Define Mental Health,define mental health
+fact-2,Informasi kesehatan mental,Why is mental health important?,why mental health important
+fact-2,Informasi kesehatan mental,What is the importance of mental health?,what importance mental health
+fact-3,Informasi kesehatan mental,What is Depression?,what depression
+fact-3,Informasi kesehatan mental,Define Depression,define depression
+fact-5,Informasi kesehatan mental,How do i know if i have Depression?,how know depression
+fact-5,Informasi kesehatan mental,Am i depressed?,depressed
+fact-5,Informasi kesehatan mental,Am i suffering from depression?,suffering depression
+fact-5,Informasi kesehatan mental,Am i mentally ill?,mentally ill
+fact-6,Informasi kesehatan mental,What is a therapist?,what therapist
+fact-6,Informasi kesehatan mental,What does a therapist do?,what therapist
+fact-7,Informasi kesehatan mental,What is therapy?,what therapy
+fact-7,Informasi kesehatan mental,Do i need therapy?,need therapy
+fact-7,Informasi kesehatan mental,Who is therapy for?,who therapy
+fact-8,Informasi kesehatan mental,What does it mean to have a mental illness?,what mean mental illness
+fact-9,Informasi kesehatan mental,Who does mental illness affect?,who mental illness affect
+fact-10,Informasi kesehatan mental,What causes mental illness?,what causes mental illness
+fact-11,Informasi kesehatan mental,What are some of the warning signs of mental illness?,what some warning signs mental illness
+fact-12,Informasi kesehatan mental,Can people with mental illness recover?,people mental illness recover
+fact-13,Informasi kesehatan mental,What should I do if I know someone who appears to have the symptoms of a mental disorder?,what know someone who appears symptoms mental disorder
+fact-14,Informasi kesehatan mental,How can I find a mental health professional for myself or my child?,how find mental health professional child
+fact-15,Informasi kesehatan mental,What treatment options are available?,what treatment options available
+fact-16,Informasi kesehatan mental,"If I become involved in treatment, what do I need to know?",become involved treatment what need know
+fact-17,Informasi kesehatan mental,What is the difference between mental health professionals?,what difference between mental health professionals
+fact-18,Informasi kesehatan mental,How can I find a mental health professional right for my child or myself?,how find mental health professional right child
+fact-19,Informasi kesehatan mental,Where else can I get help?,where else get help
+fact-20,Informasi kesehatan mental,What should I know before starting a new medication?,what know before starting new medication
+fact-21,Informasi kesehatan mental,Where can I go to find therapy?,where go find therapy
+fact-22,Informasi kesehatan mental,Where can I learn about types of mental health treatment?,where learn types mental health treatment
+fact-23,Informasi kesehatan mental,What are the different types of mental health professionals?,what different types mental health professionals
+fact-24,Informasi kesehatan mental,Where can I go to find a support group?,where go find support group
+fact-25,Informasi kesehatan mental,Can you prevent mental health problems?,prevent mental health problems
+fact-26,Informasi kesehatan mental,Are there cures for mental health problems?,cures mental health problems
+fact-26,Informasi kesehatan mental,is there any cure for mental health problems?,any cure mental health problems
+fact-27,Informasi kesehatan mental,What causes mental health problems?,what causes mental health problems
+fact-28,Informasi kesehatan mental,What do I do if I'm worried about my mental health?,what im worried mental health
+fact-29,Informasi kesehatan mental,How do I know if I'm unwell?,how know im unwell
+fact-30,Informasi kesehatan mental,How can I maintain social connections? What if I feel lonely?,how maintain social connections what feel lonely
+fact-31,Informasi kesehatan mental,What's the difference between anxiety and stress?,whats difference between anxiety stress
+fact-32,Informasi kesehatan mental,What's the difference between sadness and depression?,whats difference between sadness depression
+fact-32,Informasi kesehatan mental,difference between sadness and depression,difference between sadness depression
